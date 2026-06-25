@@ -3,14 +3,14 @@
 
 
 # File 1 of 5: Setup + Split + SVC Baseline
-# Cost: ~30 min CPU.
+
 # Stages: F1-F6 (setup, split, OTHER_TAIL bin, SVC grid search, save)
 #
 # After this file completes you'll have:
 #   - 80/20 row-level random split, stratified
 #   - OTHER_TAIL bin (54 ultra-rare classes to a single bin, 375 effective)
 #   - LinearSVC with char+word n-grams (heavily tuned)
-#   - All artifacts saved to /content/task2_v2/ for File 2+
+
 import subprocess, sys
 subprocess.check_call([sys.executable, '-m', 'pip', 'install', '-q',
     'transformers==4.44.2', 'tokenizers>=0.19,<0.20', 'huggingface_hub>=0.23,<0.25',
