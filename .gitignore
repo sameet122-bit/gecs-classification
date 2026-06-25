@@ -1,0 +1,29 @@
+# Proprietary data: never commit. The GECS dataset and lookup file are Morningstar's.
+*.csv
+*.xlsx
+*.xls
+
+# Model weights, probability matrices, and run artifacts
+*.pt
+*.pth
+*.npy
+*.npz
+*.pkl
+*.bin
+task1_clean/
+task2_v2/
+content/
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

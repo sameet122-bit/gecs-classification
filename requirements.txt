@@ -1,0 +1,12 @@
+# Python 3.10+ and a CUDA GPU recommended (T4 minimum, L4 better).
+torch>=2.1
+transformers==4.44.0
+sentence-transformers
+sentencepiece
+accelerate
+lightgbm
+scikit-learn
+scipy
+numpy
+pandas
+tqdm
